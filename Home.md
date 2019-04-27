@@ -1,14 +1,17 @@
-## [PureMVC](http://puremvc.github.com/) Go Standard Framework
+## [PureMVC](http://puremvc.github.com/) Go MultiCore Framework
 
-PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. This is the specific implementation for the [Go](https://en.wikipedia.org/wiki/Go_(programming_language)) language. It does not support [modular programming](http://en.wikipedia.org/wiki/Modular_programming) since it uses [Singletons](http://en.wikipedia.org/wiki/Singleton_pattern) as Core actors rather than the [Multiton](http://en.wikipedia.org/wiki/Multiton) used in the [MultiCore](https://github.com/PureMVC/puremvc-go-multicore-framework/wiki) Version.
+PureMVC is a lightweight framework for creating applications based upon the classic [Model-View-Controller](http://en.wikipedia.org/wiki/Model-view-controller) design meta-pattern. It supports [modular programming](http://en.wikipedia.org/wiki/Modular_programming) through the use of [Multiton](http://en.wikipedia.org/wiki/Multiton) Core actors instead of the [Singletons](http://en.wikipedia.org/wiki/Singleton_pattern) used in the [Standard](https://github.com/PureMVC/puremvc-go-standard-framework/wiki) Version.
 
-* [API Docs](https://godoc.org/github.com/PureMVC/puremvc-go-standard-framework)
-* [Unit Tests](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Go-Standard-UnitTests.png)
+* [API Docs](https://godoc.org/github.com/PureMVC/puremvc-go-multicore-framework)
+* [Unit Tests](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-Go-Multicore-UnitTests.png)
 
 ## Installation
 ```
-require github.com/puremvc/puremvc-go-standard-framework v1.0.0
+require github.com/puremvc/puremvc-go-multicore-framework v1.0.0
 ```
+
+## Utilities
+* [Pipes](https://github.com/PureMVC/puremvc-go-util-pipes/wiki)
 
 ## Platforms / Technologies
 * [Go](https://en.wikipedia.org/wiki/Go_(programming_language))
@@ -18,10 +21,10 @@ require github.com/puremvc/puremvc-go-standard-framework v1.0.0
 * [Windows](https://en.wikipedia.org/wiki/Microsoft_Windows)
 
 ## Status
-Production - [Version 1.0](https://github.com/PureMVC/puremvc-go-standard-framework/blob/master/VERSION)
+Production - [Version 1.0](https://github.com/PureMVC/puremvc-go-multicore-framework/blob/master/VERSION)
 
 ## License
-* PureMVC Standard Framework for Go - Copyright © 2019 [Saad Shams](https://www.linkedin.com/in/muizz/)
+* PureMVC MultiCore Framework for Go - Copyright © 2019 [Saad Shams](https://www.linkedin.com/in/muizz/)
 * PureMVC - Copyright © 2019 [Futurescale, Inc.](http://futurescale.com/)
 * All rights reserved.
 
